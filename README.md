@@ -1,174 +1,223 @@
-<!-- HEADER -->
+# ELANKATHIR K
 
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Elankathir K Header" />
-</p>
+### AI • SOFTWARE DEVELOPMENT • MACHINE LEARNING • WEB TECHNOLOGY
 
-<p align="center">
-  <a href="https://github.com/elankathir14">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&multiline=false&width=620&height=42&lines=Hi+there!+I'm+Elankathir+K+%F0%9F%91%8B;AI+%26+Data+Science+Student+%F0%9F%8E%93;Python+%26+Java+Developer+%F0%9F%92%BB;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Building+ideas+into+practical+solutions+%E2%9A%A1" width="100%" alt="Typing SVG" />
-  </a>
-</p>
+Building intelligent applications, exploring emerging technologies and turning ideas into practical solutions.
 
-<!-- SOCIAL LINKS -->
+[GitHub](https://github.com/elankathir14) • [LinkedIn](https://www.linkedin.com/in/elankathir-k-38bb013b/) • [LeetCode](https://leetcode.com/u/Elankathir14/)
 
-<p align="center">
-  <a href="https://github.com/elankathir14">
-    <img src="https://img.shields.io/badge/GitHub-Follow-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=elankathir14&label=PROFILE%20VIEWS&color=dc2626&style=for-the-badge" alt="Profile Views" />
-</p>
+**Explore → Learn → Experiment → Build → Improve → Innovate**
 
 ---
 
-<h2 align="center">🔴 About Me</h2>
+## WHO I AM
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&multiline=false&width=600&height=28&lines=Curious+mind.+Continuous+learning.+Building+with+AI." width="100%" alt="Typing Quote" />
-</p>
+### Learning by Building
 
-<p align="center">
-  Hey! I'm <b>Elankathir K</b>, an <b>Artificial Intelligence and Data Science student</b> passionate about software development, AI, and practical problem solving.
-  <br /><br />
-  I enjoy building projects that combine <b>Python, Java, databases, web technologies, and AI</b> to solve real-world problems.
-</p>
+I'm a B.Tech Artificial Intelligence and Data Science student at VSB Engineering College, Karur.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-🟢_Learning_%26_Building-111111?style=flat-square" alt="Status" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-AI_%26_Data_Science-DC2626?style=flat-square" alt="Focus" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Development-Python_%26_Java-111111?style=flat-square" alt="Development" />
-</p>
+I'm passionate about technology, software development, artificial intelligence and solving real-world problems through programming.
 
-<p align="center">
-  💬 <b>Currently Exploring:</b> AI, Machine Learning, Python, Java, SQL, Git & GitHub.<br />
-  ⚡ <b>Goal:</b> Turning ideas into useful applications through continuous learning and development.
-</p>
+I enjoy exploring new technologies, experimenting with ideas and building projects that combine creativity with practical implementation.
 
----
+I believe learning becomes more meaningful when we turn knowledge into something real.
 
-<h2 align="center">🔴 Featured Projects</h2>
+I don't just want to understand technology.
 
-<table width="100%" border="0" align="center">
-<tr>
+**I want to create something meaningful with it.**
 
-<td width="50%" align="center" style="padding: 18px;">
-  <h3>🚗 Vehicle Service Booking System</h3>
-  <p>
-    A web-based system designed to simplify vehicle service booking,
-    customer management, and service scheduling.
-  </p>
-  <sub>Python • HTML • CSS • SQL</sub>
-</td>
+### Areas I Explore
 
-<td width="50%" align="center" style="padding: 18px;">
-  <h3>🤖 AI Config Drift Detector</h3>
-  <p>
-    An AI-assisted tool that compares configuration files and identifies
-    configuration changes, including functional and breaking changes.
-  </p>
-  <sub>Python • YAML • JSON • DeepDiff • AI</sub>
-</td>
-
-</tr>
-</table>
+- Artificial Intelligence & Machine Learning
+- Software Development
+- Web Development
+- Data Science & Analytics
+- Database Management
+- Problem Solving & Programming
+- Emerging Technologies
 
 ---
 
-<h2 align="center">🛠️ Tech Stack & Skills</h2>
+## HOW I BUILD
 
-<p align="center"><b>Programming Languages</b></p>
+**IDEA → EXPLORE → CODE → TEST → DEBUG → IMPROVE → BUILD**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" alt="Programming Languages" />
-</p>
+I believe every project is an opportunity to learn something new.
 
-<p align="center"><b>AI & Data Science</b></p>
+My approach is simple:
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/NumPy-0a0a0a?style=for-the-badge&logo=numpy&logoColor=EF4444" alt="NumPy" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Pandas-0a0a0a?style=for-the-badge&logo=pandas&logoColor=EF4444" alt="Pandas" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Scikit--Learn-0a0a0a?style=for-the-badge&logo=scikit-learn&logoColor=EF4444" alt="Scikit-Learn" />
-</p>
-
-<p align="center"><b>Database & Development</b></p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Database and Development" />
-</p>
-
-<p align="center"><b>Tools & Technologies</b></p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=github,git,postman,figma&theme=dark" alt="Tools" />
-</p>
+- Start with an idea.
+- Understand the problem.
+- Explore possible solutions.
+- Build a working prototype.
+- Test and improve the implementation.
+- Learn from every mistake.
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
+## CURRENTLY BUILDING
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=elankathir14&show_icons=true&theme=dark&border_radius=8" width="100%" style="max-width: 440px;" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=elankathir14&layout=compact&theme=dark&border_radius=8" width="100%" style="max-width: 350px;" alt="Top Languages" />
-</p>
+### VEHICLE SERVICE BOOKING SYSTEM
+**Web Development • Database Management**
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=elankathir14&theme=dark&hide_border=false&border_radius=8" width="100%" style="max-width: 480px;" alt="GitHub Streak" />
-</p>
+A web-based vehicle service booking application designed to simplify the process of finding services, scheduling appointments and managing vehicle service information.
 
----
+**Technologies:** Python • HTML • CSS • SQL
 
-<h2 align="center">⚡ Contribution Journey</h2>
+### AI CONFIG DRIFT DETECTOR
+**Artificial Intelligence • Configuration Analysis**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-</p>
+A tool that compares JSON and YAML configuration files, identifies added, removed and modified values, and categorizes changes based on their impact.
 
----
+**Technologies:** Python • PyYAML • DeepDiff • AI Tools
 
-<h2 align="center">📚 Currently Learning</h2>
+### AI-BASED CROP YIELD PREDICTION
+**Machine Learning • Agriculture • Data Analytics**
 
-<p align="center">
-  🤖 Artificial Intelligence &nbsp; • &nbsp;
-  📊 Data Science &nbsp; • &nbsp;
-  ☕ Java &nbsp; • &nbsp;
-  🐍 Python &nbsp; • &nbsp;
-  🗄️ SQL &nbsp; • &nbsp;
-  🌐 Web Development
-</p>
+An AI-based project focused on predicting crop yield using agricultural parameters such as soil, rainfall, temperature, irrigation and fertilizer information.
+
+**Technologies:** Python • Machine Learning • Data Analysis
 
 ---
 
-<h2 align="center">📬 Let's Connect & Collaborate</h2>
+## TECH UNIVERSE
 
-<p align="center">
-  I'm interested in learning, building projects, exploring AI technologies,
-  and collaborating on interesting software projects.
-</p>
+### Programming Languages
+Java • Python • SQL
 
-<p align="center">
-  <a href="https://github.com/elankathir14">
-    <img src="https://img.shields.io/badge/GitHub-Visit_Profile-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+### Web Technologies
+HTML • CSS
 
-<p align="center">
-  <i>Keep learning. Keep building. Keep improving. 🚀</i>
-</p>
+### AI & Machine Learning
+Machine Learning Fundamentals • AI Tools • Data Analysis
+
+### Database & Development
+SQL • Database Management • Git • GitHub
+
+### Developer Tools
+VS Code • GitHub • Git
+
+### Core Skills
+Problem Solving • Logical Thinking • Debugging • Continuous Learning
+
+---
+
+## FEATURED PROJECTS
+
+### 01. VEHICLE SERVICE BOOKING SYSTEM
+
+A web-based platform designed to make vehicle service booking easier by connecting users with service providers through an organized booking system.
+
+**Key Focus:**
+- User registration and login
+- Vehicle service booking
+- Booking management
+- Database integration
+
+**Tech Stack:** Python • HTML • CSS • SQL
+
+[View Repository](https://github.com/elankathir14/VEHICLE-SERVICE-BOOKING-SYSTEM)
+
+### 02. AI CONFIG DRIFT DETECTOR
+
+An intelligent configuration comparison tool that detects differences between JSON and YAML files and helps developers understand configuration changes.
+
+**Key Focus:**
+- Added and removed configuration keys
+- Modified values and data types
+- DeepDiff-based comparison
+- Cosmetic, Functional and Breaking change classification
+- AI-assisted explanations
+
+**Tech Stack:** Python • PyYAML • DeepDiff • AI
+
+[Explore My GitHub](https://github.com/elankathir14)
+
+### 03. AI-BASED CROP YIELD PREDICTION
+
+An agriculture-focused machine learning project designed to predict crop yield using important environmental and farming parameters.
+
+**Key Focus:**
+- Crop selection
+- Soil information
+- Rainfall and temperature
+- Irrigation and fertilizer inputs
+- Yield prediction dashboard
+
+**Tech Stack:** Python • Machine Learning • Data Analysis
+
+---
+
+## MY LEARNING LAB
+
+### AI & DATA SCIENCE
+- Machine Learning
+- Artificial Intelligence
+- Data Analysis
+- Predictive Modeling
+
+### SOFTWARE DEVELOPMENT
+- Java Programming
+- Python Development
+- Web Technologies
+- Database Management
+
+### ENGINEERING
+- Problem Solving
+- Data Structures & Algorithms
+- Debugging
+- Software Development Practices
+
+---
+
+## CERTIFICATIONS & EXPERIENCE
+
+- Python Foundation – Infosys
+- Pega Internship
+- Brainary Spot Technology – Internship, Coimbatore
+
+---
+
+## CURRENTLY LEARNING
+
+- Advanced Java Programming
+- Python Development
+- Data Structures & Algorithms
+- Machine Learning
+- Artificial Intelligence
+- Full-Stack Development
+- Database Management
+
+---
+
+## GITHUB STATISTICS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=elankathir14&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=elankathir14&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=elankathir14&theme=tokyonight&hide_border=true)
+
+### CONTRIBUTION ACTIVITY
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=elankathir14&theme=tokyo-night&hide_border=true)
+
+---
+
+## CONNECT WITH ME
+
+I'm always interested in learning, collaborating, exploring new technologies and building meaningful projects.
+
+- **GitHub:** https://github.com/elankathir14
+- **LinkedIn:** https://www.linkedin.com/in/elankathir-k-38bb013b/
+- **LeetCode:** https://leetcode.com/u/Elankathir14/
+
+---
+
+# BUILD. LEARN. INNOVATE.
+
+**Turning curiosity into code and ideas into reality.**
+
+Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
+
+### ELANKATHIR K.
