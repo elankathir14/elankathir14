@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # ELANKATHIR K.
 
@@ -105,15 +104,15 @@ A web-based vehicle service management system designed to simplify customer regi
 
 <td width="50%" valign="top">
 
-### AI CONFIG DRIFT DETECTOR
+### AQUATRACE AI – PLASTIC POLLUTION TRACKING SYSTEM
 
-**Artificial Intelligence • Configuration Management**
+**Artificial Intelligence • Environmental Technology**
 
-A configuration comparison tool designed to identify differences between JSON and YAML files and classify changes based on their impact.
+An AI-powered marine plastic pollution monitoring platform designed to detect plastic waste, track pollution observations, identify environmental hotspots and support coastal cleanup planning using computer vision and geospatial analysis.
 
-`Python` `JSON` `YAML` `DeepDiff`
+`Python` `FastAPI` `React` `YOLO` `SQLite` `Gemini AI`
 
-[Repository](https://github.com/elankathir14/config-drift-detector)
+[Repository](https://github.com/elankathir14/Plastic_pollution_TrackingSystem)
 
 </td>
 
@@ -254,15 +253,15 @@ A web application designed to organize customer registration, vehicle informatio
 
 <td width="50%" valign="top">
 
-### AI CONFIG DRIFT DETECTOR
+### AQUATRACE AI – PLASTIC POLLUTION TRACKING SYSTEM
 
-**Configuration Difference Analysis**
+**AI-Powered Marine Environmental Intelligence**
 
-Identifies configuration changes between JSON and YAML files and highlights their potential impact.
+An intelligent environmental monitoring system that combines YOLO-based plastic waste detection, AI-powered environmental assessment, pollution hotspot identification and coastal cleanup optimization.
 
-`Python` `JSON` `YAML` `DeepDiff`
+`Python` `FastAPI` `React` `YOLO` `SQLite` `Gemini AI`
 
-[Explore Repository](https://github.com/elankathir14/config-drift-detector)
+[Explore Repository](https://github.com/elankathir14/Plastic_pollution_TrackingSystem)
 
 </td>
 
