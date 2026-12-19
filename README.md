@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # ELANKATHIR K.
 
@@ -98,7 +98,7 @@ A web-based vehicle service management system designed to simplify customer regi
 
 `Python` `HTML` `CSS` `SQL`
 
-[Repository](https://github.com/elankathir14/Vehicle-Service-Booking-System)
+[Repository](https://github.com/elankathir14/VEHICLE-SERVICE-BOOKING-SYSTEM)
 
 </td>
 
@@ -231,3 +231,212 @@ A personal developer portfolio designed to showcase technical skills, projects, 
 </table>
 
 ---
+
+## FEATURED PROJECTS
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### VEHICLE SERVICE BOOKING SYSTEM
+
+**Vehicle Service Management Platform**
+
+A web application designed to organize customer registration, vehicle information and service booking operations.
+
+`Python` `HTML` `CSS` `SQL`
+
+[Explore Repository](https://github.com/elankathir14/VEHICLE-SERVICE-BOOKING-SYSTEM)
+
+</td>
+
+<td width="50%" valign="top">
+
+### AQUATRACE AI – PLASTIC POLLUTION TRACKING SYSTEM
+
+**AI-Powered Marine Environmental Intelligence**
+
+An intelligent environmental monitoring system that combines YOLO-based plastic waste detection, AI-powered environmental assessment, pollution hotspot identification and coastal cleanup optimization.
+
+`Python` `FastAPI` `React` `YOLO` `SQLite` `Gemini AI`
+
+[Explore Repository](https://github.com/elankathir14/Plastic_pollution_TrackingSystem)
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## THE LAB
+
+<table>
+<tr>
+
+<td width="33%" valign="top">
+
+### AI LAB
+
+**Exploring**
+
+- Machine Learning
+- Artificial Intelligence
+- Predictive Modelling
+- Data Analysis
+
+</td>
+
+<td width="33%" valign="top">
+
+### ENGINEERING LAB
+
+**Exploring**
+
+- Java Programming
+- Python Development
+- Data Structures
+- Problem Solving
+
+</td>
+
+<td width="33%" valign="top">
+
+### DEVELOPMENT LAB
+
+**Exploring**
+
+- Web Development
+- Database Management
+- Application Development
+- Git & GitHub
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## ACHIEVEMENTS & EXPERIENCE
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### CERTIFICATIONS
+
+**Python Foundation — Infosys**
+
+Foundation-level Python programming certification.
+
+</td>
+
+<td width="50%" valign="top">
+
+### INTERNSHIP
+
+**Pega Internship**
+
+Industry learning and practical technology exposure.
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## CURRENTLY LEARNING
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+### CORE ENGINEERING
+
+- Java Programming
+- Data Structures & Algorithms
+- Problem Solving
+- SQL
+
+</td>
+
+<td width="50%" valign="top">
+
+### AI & DEVELOPMENT
+
+- Machine Learning
+- Artificial Intelligence
+- React Development
+- Software Engineering
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## GITHUB
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=elankathir14&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elankathir14&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8"/>
+
+</div>
+
+---
+
+## CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=elankathir14&theme=github-compact&hide_border=true&area=true" width="95%" alt="Contribution Activity Graph"/>
+
+</div>
+
+---
+
+## CONNECT WITH ME
+
+<div align="center">
+
+I'm always open to interesting conversations, collaborations, projects and learning opportunities.
+
+<br/>
+
+<a href="https://github.com/elankathir14">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/elankathir-k-38bb013b1/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/Elankathir14/">
+<img src="https://img.shields.io/badge/LeetCode-My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+&nbsp;
+<a href="mailto:elankathir142008@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### BUILD SOMETHING MEANINGFUL.
+
+**Learn continuously. Build confidently. Improve every day.**
+
+<br/>
+
+**ELANKATHIR K.**
+
+</div>\
