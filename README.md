@@ -398,10 +398,6 @@ Industry learning and practical technology exposure.
 
 <div align="center">
 
-### My GitHub Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=elankathir14&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Graph"/>
-
 ### Contribution Streak
 
 <img src="https://streak-stats.demolab.com?user=elankathir14&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="80%" alt="GitHub Contribution Streak"/>
