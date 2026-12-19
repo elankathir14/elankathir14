@@ -408,6 +408,15 @@ Industry learning and practical technology exposure.
 
 </div>
 
+## DAILY CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/38BDF8/elankathir14" alt="Elankathir Daily GitHub Contributions" width="100%"/>
+
+</div>
+
+
 ---
 
 
