@@ -383,37 +383,41 @@ Industry learning and practical technology exposure.
 
 ## GITHUB
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=elankathir14&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=elankathir14&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=elankathir14\&show_icons=true\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&include_all_commits=true)"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elankathir14&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=elankathir14&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=elankathir14\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8)"/>
 
-</div>
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/Public_Repositories-13-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Public_Repositories-13-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Total_Commits-108-38BDF8?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Total_Commits-108-38BDF8?style=for-the-badge\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Total_Issues-0-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Total_Issues-0-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)"/>
+
+\</div>
 
 ---
-
 
 ## CONTRIBUTION ACTIVITY
 
-<div align="center">
+\<div align="center">
 
 ### Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=elankathir14&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="80%" alt="GitHub Contribution Streak"/>
+\<img src="[https://streak-stats.demolab.com?user=elankathir14&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=elankathir14\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" width="80%" alt="GitHub Contribution Streak"/>
 
-</div>
+\</div>
 
 ## DAILY CONTRIBUTION ACTIVITY
 
-<div align="center">
+\<div align="center">
 
-<img src="https://ghchart.rshah.org/38BDF8/elankathir14" alt="Elankathir Daily GitHub Contributions" width="100%"/>
+\<img src="[https://ghchart.rshah.org/38BDF8/elankathir14](https://ghchart.rshah.org/38BDF8/elankathir14)" alt="Elankathir Daily GitHub Contributions" width="100%"/>
 
-</div>
+\</div>
 
 
 ---
+
 
 
 ## CONNECT WITH ME
